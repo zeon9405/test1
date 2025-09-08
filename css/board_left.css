@@ -1,0 +1,103 @@
+/* 게시판 페이지의 좌측 */ 
+aside { 
+    width: 190px;
+ 
+} 
+/* 로그인 */ 
+aside #login_box { 
+    width: 190px;
+    background-color: rgb(238, 238, 238);
+    border: 1px solid rgb(222, 222, 222);
+    border-radius: 10px;
+} 
+#join{
+    margin-left: 6px;
+}
+aside #login_title { 
+    margin:10px 0 0 10px; 
+} 
+aside #input_button { 
+    margin:10px 0 0 10px; 
+} 
+aside #login_input { 
+    margin-left: -30px;
+    float: left;
+} 
+aside #login_btn { 
+    margin:12px 0 0 5px;
+} 
+aside #login_input input { 
+    width: 95px;
+    border:solid 1px #dddddd; 
+} 
+aside #login_input li {  
+    margin-top:2px; 
+}    
+aside #join_search { 
+    margin:10px 0 0 5px;     
+} 
+aside img#attend { 
+    margin-top:15px; 
+} 
+aside #guestbook{
+    width: 190px;
+    background-color: rgb(238, 238, 238);
+    border: 1px solid rgb(222, 222, 222);
+    border-radius: 10px;
+    margin: 10px 0 0 0;
+}
+aside #guestbook img{
+    margin: 10px 0 0 10px;
+}
+aside #guestbook hr{
+    width: 90%;
+    border-color: rgb(222, 222, 222);
+}
+aside #guestbook ul{
+    list-style-image: url(../img/icon_blue.gif);
+}
+/* 서브 메뉴 */ 
+aside #sub_menu { 
+ 
+ 
+ 
+ 
+    /* border:solid 1px #ff0000; */ 
+} 
+aside #sub_menu ul { 
+    padding:80px 0 0 30px; 
+} 
+aside #sub_menu li { 
+    margin:10px 0 0 0; 
+} 
+aside #sub_menu a:link { 
+ 
+ 
+} 
+aside #sub_menu a:hover { 
+ 
+ 
+ 
+} 
+aside #sub_menu a:visited { 
+     
+ 
+ 
+} 
+aside #sub_menu a:active { 
+ 
+ 
+} 
+/* 배너 */ 
+aside #sub_banner { 
+ 
+ 
+ 
+} 
+aside #sub_banner ul { 
+    padding:6px 0 0 4px; 
+} 
+aside #sub_banner ul img { 
+ 
+ 
+}

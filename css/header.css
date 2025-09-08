@@ -1,0 +1,49 @@
+/* 상단 헤더 */ 
+header { 
+     
+ 
+} 
+header #logo { 
+    position: relative;
+    float: left;
+    left: 5px;
+    top: 5px;
+ 
+} 
+header #top_menu { 
+    float: right;
+} 
+header #top_menu ul li {
+  display: inline-block;
+}
+header #main_menu {
+    float: right;
+    display: inline-block;
+    background-image: url(../img/main_menu_bg.png);
+    background-repeat: no-repeat;
+    float: right;
+    height: 40px;
+    margin-top: 10px;
+    width: 760px;
+} 
+header #main_menu li { 
+    display: inline-block;
+    margin-right: 75px;
+    color: white;
+} 
+header #main_menu ul{
+    margin-left: 30px;
+}
+header #main_menu a:link { 
+ 
+ 
+} 
+header #main_menu a:hover { 
+ 
+} 
+header #main_menu a:visited { 
+ 
+} 
+header #main_menu a:active { 
+ 
+}

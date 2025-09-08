@@ -1,0 +1,91 @@
+/* 우측 메인 콘텐츠 */ 
+section #main { 
+    float: right;
+    width: 760px;
+} 
+section #notice_free_youtube{
+    width: 760px;
+}
+section#main h2#board_title { 
+    margin-top:20px; 
+    padding:0 0 5px 0; 
+    border-bottom:solid 1px #bbbbbb; 
+} 
+#notice_freeboard{
+    width: 350px;
+}
+#notice_freeboard ul{
+    float: right;
+}
+#more_btn{
+    float: right;
+}
+div #youtube{
+    float: right;
+    width: 350px;
+}
+
+section#main #total_search { 
+} 
+section#main #total { 
+} 
+section#main #search { 
+} 
+section#main #search #select_img { 
+} 
+section#main #search #search_select { 
+} 
+section#main #search #search_input { 
+} 
+section#main #search #search_input input { 
+} 
+section#main #search #search_btn { 
+} 
+section#main table { 
+} 
+section#main tr { 
+height:30px; 
+} 
+section#main th { 
+border-top:solid 2px #aaaaaa; 
+background-color:#eeeeee; 
+} 
+section#main td { 
+border-bottom:solid 1px #dddddd; 
+} 
+section#main td.col1 { 
+} 
+section#main td.col3 { 
+} 
+section#main td.col2 { 
+ 
+} 
+section#main td.col4 { 
+ 
+} 
+section#main td.col5 { 
+     
+} 
+section#main td a:link { 
+ 
+} 
+section#main td a:hover { 
+     
+} 
+section#main td a:visited { 
+     
+} 
+section#main td a:active { 
+     
+} 
+section #buttons { 
+     
+ 
+} 
+section #buttons .col1 { 
+ 
+} 
+section #buttons .col2 { 
+ 
+ 
+}
